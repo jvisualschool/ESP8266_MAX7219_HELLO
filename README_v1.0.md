@@ -5,6 +5,8 @@
 - **OLED (SSD1306):** 실시간 대시보드 (날씨 요약, RSSI, 기온/습도, IP, 날짜/시간 상시 표시).
 - **자동 동기화:** OpenWeatherMap API(날씨) 및 NTP(시간) 자동 업데이트.
 
+![Smart Dashboard v1.0](screenshots/main_view.jpg)
+
 ## 하드웨어 연결 (v1.0 기준)
 - **보드:** ESP8266 NodeMCU v2
 - **전원:** USB 포트 (4개 패널 기준 안정적 구동)
