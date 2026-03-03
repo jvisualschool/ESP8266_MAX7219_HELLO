@@ -1,0 +1,27 @@
+# Build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+fp.elf*
+*.bin
+*.elf
+*.hex
+
+# Arduino artifacts
+build/
+libraries/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+/MainApp/MainApp.ino
+# (코드에 WiFi 비밀번호와 API 키가 직접 포함되어 있으므로 주의가 필요합니다. 
+# 나중에 별도 파일로 분리하는 것이 좋지만, 현재는 전체 소스 보관을 위해 
+# 일단 추적에 포함할 수 있게 이 줄은 주석 처리합니다.)
+
+# Added by ggshield
+.cache_ggshield
